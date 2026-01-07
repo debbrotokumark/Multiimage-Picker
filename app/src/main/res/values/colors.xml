@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="main_color">#08454d</color>
+    <color name="main_deep">#002326</color>
+    <color name="main_color_ash">#99C8BF</color>
+    <color name="green">#084014</color>
+    <color name="greenlight">#118A2A</color>
+    <color name="red">#E91E63</color>
+    <color name="violet">#673AB7</color>
+    <color name="gray_hint">#9E9E9E</color>
+    <color name="ash_light">#f8f8f8</color>
+    <color name="redAsh">#1D8A1010</color>
+    <color name="greenAshlight">#40118A2A</color>
+    <color name="soft_sky_blue">#4EB8F1F8</color>
+    <color name="white_main_ash">#9CFFFFFF</color>
+</resources>
